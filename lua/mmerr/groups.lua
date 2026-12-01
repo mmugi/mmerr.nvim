@@ -314,9 +314,9 @@ function M.setup(palette)
 
     -- gitsigns
     GitSignsVirtLnum = { link = "LineNr" },
-    GitSignsAddInline = { fg = palette.turquoise, bg = palette.black },
+    GitSignsAddInline = { reverse = true },
     GitSignsChangeInline = { link = "GitSignsAddInline" },
-    GitSignsDeleteInline = { fg = palette.folly, bg = palette.white },
+    GitSignsDeleteInline = { reverse = true },
 
     -- lazy
     LazyNormal = { link = "NormalFloat" },
