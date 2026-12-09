@@ -376,6 +376,18 @@ function M.setup(palette)
     NvimTreeModifiedIcon = { link = "NvimTreeGitDirtyIcon" },
     NvimTreeModifiedFileHL = { italic = true },
     NvimTreeOpenedHL = { bg = palette.twilight },
+
+    -- dropbar
+    DropBarIconUIPickPivot = { fg = palette.folly },
+    DropBarPreview = { link = "CurSearch" },
+    DropBarMenuThumb = { bg = palette.cyan },
+    DropBarMenuCurrentContext = { fg = palette.cyan, bg = palette.graphite },
+    DropBarMenuHoverEntry = { fg = palette.black, bg = palette.cyan, bold = true },
+    DropBarIconUISeparator = { link = "NonText" },
+    DropBarIconUISeparatorMenu = { link = "NonText" },
+    DropBarIconUIIndicator = { link = "NonText" },
+    DropBarMenuHoverIcon = { fg = palette.graphite, bg = palette.blue },
+    DropBarFzfMatch = { fg = palette.black, bg = palette.pure_white },
   }
 end
 
