@@ -56,7 +56,7 @@ function M.setup(palette)
     TabLine = { fg = palette.dusk },
     TabLineSel = { fg = palette.white, bg = palette.twilight },
     TabLineFill = { link = "TabLine" },
-    WildMenu = { link = "PmenuSel" },
+    WildMenu = { fg = palette.lime, bg = palette.red, bold = true },
 
     MsgArea = {},
     ErrorMsg = { fg = palette.red },
@@ -77,9 +77,9 @@ function M.setup(palette)
     FloatShadowThrough = { bg = palette.gray, blend = 100 },
 
     Pmenu = { fg = palette.scarlet, bg = palette.black },
-    PmenuSel = { reverse = true, bold = true },
+    PmenuSel = { fg = palette.black, bg = palette.scarlet, bold = true },
     PmenuMatch = { fg = palette.moon },
-    PmenuMatchSel = { fg = palette.lemon, bg = palette.scarlet },
+    PmenuMatchSel = { fg = palette.scarlet, bg = palette.lemon },
     PmenuKind = { link = "Pmenu" },
     PmenuKindSel = { link = "PmenuSel" },
     PmenuExtra = { link = "Pmenu" },
