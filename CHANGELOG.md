@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.0](https://github.com/mmugi/mmerr.nvim/compare/v2.0.0...v2.1.0) (2026-12-09)
+
+
+### Features
+
+* change the bright green, blue, and white terminal colors ([#19](https://github.com/mmugi/mmerr.nvim/issues/19)) ([05e8471](https://github.com/mmugi/mmerr.nvim/commit/05e8471d8bf34c5b95ac98b7798d2e66d1c8d096))
+* **dropbar:** add highlights for dropbar.nvim ([#25](https://github.com/mmugi/mmerr.nvim/issues/25)) ([e94a9e8](https://github.com/mmugi/mmerr.nvim/commit/e94a9e81511d9b6ae2dadb0fcda2bf1ba635e8e2))
+* **editor:** change the CursorColumn and Title colors ([#21](https://github.com/mmugi/mmerr.nvim/issues/21)) ([ceac495](https://github.com/mmugi/mmerr.nvim/commit/ceac4957d951733ea65fe1aa91d77a70076d8cd4))
+* **editor:** change the WildMenu colors ([#23](https://github.com/mmugi/mmerr.nvim/issues/23)) ([5b50beb](https://github.com/mmugi/mmerr.nvim/commit/5b50beb695e416f36052ce9a2bab88c5900ef777))
+* **gitsigns:** reverse the diff colors for word diff highlights ([#22](https://github.com/mmugi/mmerr.nvim/issues/22)) ([a8c261b](https://github.com/mmugi/mmerr.nvim/commit/a8c261bc738b0a02e7c7dccceb1dac93a94c5ba1))
+* **nvim-tree:** add highlights for nvim-tree.lua ([#24](https://github.com/mmugi/mmerr.nvim/issues/24)) ([85b849d](https://github.com/mmugi/mmerr.nvim/commit/85b849dea6fef456c2c8d2b29104804b23354bac))
+
 ## [2.0.0](https://github.com/mmugi/mmerr.nvim/compare/v1.0.0...v2.0.0) (2026-11-07)
 
 
