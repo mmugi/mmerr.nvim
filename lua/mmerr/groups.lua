@@ -56,7 +56,7 @@ function M.setup(palette)
     TabLine = { fg = palette.dusk },
     TabLineSel = { fg = palette.white, bg = palette.twilight },
     TabLineFill = { link = "TabLine" },
-    WildMenu = { link = "PmenuSel" },
+    WildMenu = { fg = palette.lime, bg = palette.red, bold = true },
 
     MsgArea = {},
     ErrorMsg = { fg = palette.red },
