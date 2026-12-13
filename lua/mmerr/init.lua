@@ -22,6 +22,7 @@ local TRANSPARENT_HIGHLIGHT_GROUPS = {
   "FloatTitle",
   "Pmenu",
   "TelescopeNormal",
+  "ScrollbarMinimapBase",
 }
 
 ---@param opts? mmerr.Config
