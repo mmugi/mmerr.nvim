@@ -5,7 +5,7 @@ local palette = {
 
   black = "#08080b",
   charcoal = "#202029",
-  graphite = "#36354a",
+  graphite = "#41424c",
   gray = "#6e7174",
   moon = "#c6c4ca",
   white = "#eff7fe",
