@@ -301,32 +301,34 @@ function M.setup(palette)
     ["@markup.heading.1.delimiter.vimdoc"] = { link = "NonText" },
     ["@markup.heading.2.delimiter.vimdoc"] = { link = "NonText" },
 
-    -- telescope
-    TelescopeNormal = { fg = palette.fg, bg = palette.charcoal },
-    TelescopeMatching = { fg = palette.purple },
-    TelescopePreviewMatch = { link = "CurSearch" },
-    TelescopePreviewLine = { link = "TelescopePreviewMatch" },
-    TelescopeSelection = { bg = palette.graphite },
-    TelescopeSelectionCaret = { fg = palette.capri, bg = palette.graphite },
-    TelescopeBorder = { link = "TelescopeNormal" },
-    TelescopePromptPrefix = { fg = palette.coral },
-    TelescopePromptCounter = { link = "TelescopePromptPrefix" },
-    TelescopeTitle = { bold = true },
-    TelescopeResultsMethod = { link = "Function" },
-    TelescopeResultsStruct = { link = "Structure" },
-    TelescopeResultsDiffAdd = { link = "Added" },
-    TelescopeResultsDiffChange = { link = "Changed" },
-    TelescopeResultsDiffDelete = { link = "Removed" },
+    -- dropbar
+    DropBarIconUIPickPivot = { fg = palette.folly },
+    DropBarPreview = { link = "CurSearch" },
+    DropBarMenuThumb = { bg = palette.cyan },
+    DropBarMenuCurrentContext = { fg = palette.cyan, bg = palette.graphite },
+    DropBarMenuHoverEntry = { fg = palette.black, bg = palette.cyan, bold = true },
+    DropBarIconUISeparator = { link = "NonText" },
+    DropBarIconUISeparatorMenu = { link = "NonText" },
+    DropBarIconUIIndicator = { link = "NonText" },
+    DropBarMenuHoverIcon = { fg = palette.graphite, bg = palette.blue },
+    DropBarFzfMatch = { fg = palette.black, bg = palette.pure_white },
 
-    -- incline
-    InclineNormal = { fg = palette.fg },
-    InclineNormalNC = { fg = palette.dusk },
+    -- flash
+    FlashLabel = { fg = palette.black, bg = palette.bubblegum, bold = true },
+    FlashMatch = { fg = palette.white, bg = palette.purple },
+    FlashCurrent = { fg = palette.black, bg = palette.ice },
+    FlashBackdrop = { link = "Comment" },
+    FlashCursor = { link = "Cursor" },
 
     -- gitsigns
     GitSignsVirtLnum = { link = "LineNr" },
     GitSignsAddInline = { reverse = true },
     GitSignsChangeInline = { link = "GitSignsAddInline" },
     GitSignsDeleteInline = { reverse = true },
+
+    -- incline
+    InclineNormal = { fg = palette.fg },
+    InclineNormalNC = { fg = palette.dusk },
 
     -- lazy
     LazyNormal = { link = "NormalFloat" },
@@ -356,57 +358,6 @@ function M.setup(palette)
     LazyReasonRuntime = { link = "LazyReasonStart" },
     LazyReasonImport = { link = "LazyReasonStart" },
     LazyReasonRequire = { link = "LazyReasonStart" },
-
-    -- nvim-tree
-    NvimTreeCursorLine = { bg = palette.graphite },
-    NvimTreeWindowPicker = { fg = palette.black, bg = palette.moon, bold = true },
-
-    NvimTreeRootFolder = { fg = palette.candy, bold = true },
-    NvimTreeFolderName = { fg = palette.cloud, bold = true },
-    NvimTreeOpenedFolderName = { link = "NvimTreeFolderName" },
-    NvimTreeEmptyFolderName = { link = "NvimTreeFolderName" },
-    NvimTreeSymlink = { fg = palette.purple, bold = true },
-    NvimTreeSymlinkFolderName = { link = "NvimTreeSymlink" },
-    NvimTreeExecFile = { fg = palette.white },
-    NvimTreeImageFile = { fg = palette.white },
-    NvimTreeSpecialFile = { fg = palette.white },
-
-    NvimTreeFolderIcon = { fg = palette.dusk },
-    NvimTreeFolderArrowOpen = { link = "NvimTreeFolderIcon" },
-    NvimTreeFolderArrowClosed = { link = "NvimTreeFolderIcon" },
-    NvimTreeIndentMarker = { fg = palette.koamaru },
-
-    NvimTreeLiveFilterPrefix = { fg = palette.moon },
-    NvimTreeLiveFilterValue = { link = "NvimTreeLiveFilterPrefix" },
-
-    NvimTreeGitNewIcon = { fg = palette.coral },
-    NvimTreeGitStagedIcon = { fg = palette.green },
-    NvimTreeGitRenamedIcon = { link = "NvimTreeGitStagedIcon" },
-    NvimTreeGitDirtyIcon = { fg = palette.lemon },
-    NvimTreeGitDeletedIcon = { fg = palette.red },
-    NvimTreeGitMergeIcon = { fg = palette.yellow },
-    NvimTreeGitIgnoredIcon = { fg = palette.gray },
-    NvimTreeGitFolderDirtyHL = { fg = palette.mint },
-
-    NvimTreeBookmarkIcon = { fg = palette.folly, bold = true },
-    NvimTreeBookmarkHL = { link = "NvimTreeBookmarkIcon" },
-    NvimTreeCopiedHL = { fg = palette.white, bg = palette.purple },
-    NvimTreeCutHL = { fg = palette.white, bg = palette.red },
-    NvimTreeModifiedIcon = { link = "NvimTreeGitDirtyIcon" },
-    NvimTreeModifiedFileHL = { italic = true },
-    NvimTreeOpenedHL = { bg = palette.twilight },
-
-    -- dropbar
-    DropBarIconUIPickPivot = { fg = palette.folly },
-    DropBarPreview = { link = "CurSearch" },
-    DropBarMenuThumb = { bg = palette.cyan },
-    DropBarMenuCurrentContext = { fg = palette.cyan, bg = palette.graphite },
-    DropBarMenuHoverEntry = { fg = palette.black, bg = palette.cyan, bold = true },
-    DropBarIconUISeparator = { link = "NonText" },
-    DropBarIconUISeparatorMenu = { link = "NonText" },
-    DropBarIconUIIndicator = { link = "NonText" },
-    DropBarMenuHoverIcon = { fg = palette.graphite, bg = palette.blue },
-    DropBarFzfMatch = { fg = palette.black, bg = palette.pure_white },
 
     -- nvim-scrollbar
     ScrollbarTrack = { link = "Normal" },
@@ -464,12 +415,61 @@ function M.setup(palette)
     ScrollbarMinimapVGitChange = { link = "ScrollbarVGitChange" },
     ScrollbarMinimapVGitDelete = { link = "ScrollbarVGitDelete" },
 
-    -- flash
-    FlashLabel = { fg = palette.black, bg = palette.bubblegum, bold = true },
-    FlashMatch = { fg = palette.white, bg = palette.purple },
-    FlashCurrent = { fg = palette.black, bg = palette.ice },
-    FlashBackdrop = { link = "Comment" },
-    FlashCursor = { link = "Cursor" },
+    -- nvim-tree
+    NvimTreeCursorLine = { bg = palette.graphite },
+    NvimTreeWindowPicker = { fg = palette.black, bg = palette.moon, bold = true },
+
+    NvimTreeRootFolder = { fg = palette.candy, bold = true },
+    NvimTreeFolderName = { fg = palette.cloud, bold = true },
+    NvimTreeOpenedFolderName = { link = "NvimTreeFolderName" },
+    NvimTreeEmptyFolderName = { link = "NvimTreeFolderName" },
+    NvimTreeSymlink = { fg = palette.purple, bold = true },
+    NvimTreeSymlinkFolderName = { link = "NvimTreeSymlink" },
+    NvimTreeExecFile = { fg = palette.white },
+    NvimTreeImageFile = { fg = palette.white },
+    NvimTreeSpecialFile = { fg = palette.white },
+
+    NvimTreeFolderIcon = { fg = palette.dusk },
+    NvimTreeFolderArrowOpen = { link = "NvimTreeFolderIcon" },
+    NvimTreeFolderArrowClosed = { link = "NvimTreeFolderIcon" },
+    NvimTreeIndentMarker = { fg = palette.koamaru },
+
+    NvimTreeLiveFilterPrefix = { fg = palette.moon },
+    NvimTreeLiveFilterValue = { link = "NvimTreeLiveFilterPrefix" },
+
+    NvimTreeGitNewIcon = { fg = palette.coral },
+    NvimTreeGitStagedIcon = { fg = palette.green },
+    NvimTreeGitRenamedIcon = { link = "NvimTreeGitStagedIcon" },
+    NvimTreeGitDirtyIcon = { fg = palette.lemon },
+    NvimTreeGitDeletedIcon = { fg = palette.red },
+    NvimTreeGitMergeIcon = { fg = palette.yellow },
+    NvimTreeGitIgnoredIcon = { fg = palette.gray },
+    NvimTreeGitFolderDirtyHL = { fg = palette.mint },
+
+    NvimTreeBookmarkIcon = { fg = palette.folly, bold = true },
+    NvimTreeBookmarkHL = { link = "NvimTreeBookmarkIcon" },
+    NvimTreeCopiedHL = { fg = palette.white, bg = palette.purple },
+    NvimTreeCutHL = { fg = palette.white, bg = palette.red },
+    NvimTreeModifiedIcon = { link = "NvimTreeGitDirtyIcon" },
+    NvimTreeModifiedFileHL = { italic = true },
+    NvimTreeOpenedHL = { bg = palette.twilight },
+
+    -- telescope
+    TelescopeNormal = { fg = palette.fg, bg = palette.charcoal },
+    TelescopeMatching = { fg = palette.purple },
+    TelescopePreviewMatch = { link = "CurSearch" },
+    TelescopePreviewLine = { link = "TelescopePreviewMatch" },
+    TelescopeSelection = { bg = palette.graphite },
+    TelescopeSelectionCaret = { fg = palette.capri, bg = palette.graphite },
+    TelescopeBorder = { link = "TelescopeNormal" },
+    TelescopePromptPrefix = { fg = palette.coral },
+    TelescopePromptCounter = { link = "TelescopePromptPrefix" },
+    TelescopeTitle = { bold = true },
+    TelescopeResultsMethod = { link = "Function" },
+    TelescopeResultsStruct = { link = "Structure" },
+    TelescopeResultsDiffAdd = { link = "Added" },
+    TelescopeResultsDiffChange = { link = "Changed" },
+    TelescopeResultsDiffDelete = { link = "Removed" },
   }
 end
 
