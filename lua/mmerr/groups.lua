@@ -11,6 +11,7 @@ function M.setup(palette)
     TermCursor = { reverse = true },
 
     CursorLine = { underline = true, sp = palette.folly },
+    QuickFixLine = { bg = palette.koamaru },
     CursorColumn = { bg = palette.folly },
     ColorColumn = { bg = palette.twilight },
     MatchParen = { fg = palette.white, bg = palette.rose },
@@ -34,7 +35,6 @@ function M.setup(palette)
     CursorLineFold = { link = "SignColumn" },
 
     Directory = { fg = palette.blue },
-    QuickFixLine = { bg = palette.koamaru },
 
     WinSeparator = { fg = palette.dusk },
     MsgSeparator = { link = "WinSeparator" },
@@ -68,9 +68,10 @@ function M.setup(palette)
     StderrMsg = { link = "ErrorMsg" },
     StdoutMsg = {},
 
+    Title = { fg = palette.cyan, bold = true },
+
     NormalFloat = { fg = palette.cyan, bg = palette.black },
     FloatBorder = { link = "NormalFloat" },
-    Title = { fg = palette.cyan, bold = true },
     FloatTitle = { fg = palette.cyan, bg = palette.black, bold = true },
     FloatFooter = { link = "FloatTitle" },
     FloatShadow = { bg = palette.gray, blend = 80 },
@@ -329,18 +330,22 @@ function M.setup(palette)
 
     -- lazy
     LazyNormal = { link = "NormalFloat" },
-    LazyH1 = { link = "LazyButtonActive" },
     LazyButton = { link = "LazyNormal" },
     LazyButtonActive = { reverse = true, bold = true },
+    LazyH1 = { link = "LazyButtonActive" },
+
     LazySpecial = { bold = true },
     LazyValue = { link = "LazyNormal" },
     LazyDir = { link = "LazyNormal" },
     LazyLocal = { fg = palette.pure_white },
+
     LazyProgressDone = { fg = palette.green },
     LazyProgressTodo = { fg = palette.gray },
+
     LazyCommit = { fg = palette.moon },
     LazyCommitType = { fg = palette.pure_white, bold = true },
     LazyCommitIssue = { fg = palette.pure_white },
+
     LazyReasonStart = { fg = palette.green },
     LazyReasonPlugin = { link = "LazyReasonStart" },
     LazyReasonEvent = { link = "LazyReasonStart" },
@@ -354,6 +359,8 @@ function M.setup(palette)
 
     -- nvim-tree
     NvimTreeCursorLine = { bg = palette.graphite },
+    NvimTreeWindowPicker = { fg = palette.black, bg = palette.moon, bold = true },
+
     NvimTreeRootFolder = { fg = palette.candy, bold = true },
     NvimTreeFolderName = { fg = palette.cloud, bold = true },
     NvimTreeOpenedFolderName = { link = "NvimTreeFolderName" },
@@ -363,21 +370,24 @@ function M.setup(palette)
     NvimTreeExecFile = { fg = palette.white },
     NvimTreeImageFile = { fg = palette.white },
     NvimTreeSpecialFile = { fg = palette.white },
+
+    NvimTreeFolderIcon = { fg = palette.dusk },
+    NvimTreeFolderArrowOpen = { link = "NvimTreeFolderIcon" },
+    NvimTreeFolderArrowClosed = { link = "NvimTreeFolderIcon" },
+    NvimTreeIndentMarker = { fg = palette.koamaru },
+
+    NvimTreeLiveFilterPrefix = { fg = palette.moon },
+    NvimTreeLiveFilterValue = { link = "NvimTreeLiveFilterPrefix" },
+
     NvimTreeGitNewIcon = { fg = palette.coral },
     NvimTreeGitStagedIcon = { fg = palette.green },
     NvimTreeGitRenamedIcon = { link = "NvimTreeGitStagedIcon" },
     NvimTreeGitDirtyIcon = { fg = palette.lemon },
     NvimTreeGitDeletedIcon = { fg = palette.red },
-    NvimTreeGitFolderDirtyHL = { fg = palette.mint },
     NvimTreeGitMergeIcon = { fg = palette.yellow },
     NvimTreeGitIgnoredIcon = { fg = palette.gray },
-    NvimTreeFolderIcon = { fg = palette.dusk },
-    NvimTreeFolderArrowOpen = { link = "NvimTreeFolderIcon" },
-    NvimTreeFolderArrowClosed = { link = "NvimTreeFolderIcon" },
-    NvimTreeIndentMarker = { fg = palette.koamaru },
-    NvimTreeWindowPicker = { fg = palette.black, bg = palette.moon, bold = true },
-    NvimTreeLiveFilterPrefix = { fg = palette.moon },
-    NvimTreeLiveFilterValue = { link = "NvimTreeLiveFilterPrefix" },
+    NvimTreeGitFolderDirtyHL = { fg = palette.mint },
+
     NvimTreeBookmarkIcon = { fg = palette.folly, bold = true },
     NvimTreeBookmarkHL = { link = "NvimTreeBookmarkIcon" },
     NvimTreeCopiedHL = { fg = palette.white, bg = palette.purple },
@@ -402,6 +412,7 @@ function M.setup(palette)
     ScrollbarTrack = { link = "Normal" },
     ScrollbarThumb = { bg = palette.gray },
     ScrollbarThumbPressed = { link = "ScrollbarThumb" },
+
     ScrollbarSearch = { fg = palette.melon },
     ScrollbarCursor = { fg = palette.folly },
     ScrollbarJumpLabel = { fg = palette.folly },
@@ -412,6 +423,7 @@ function M.setup(palette)
     ScrollbarMark = { fg = palette.green },
     ScrollbarChangeOlder = { fg = palette.dusk },
     ScrollbarChangeNewer = { link = "ScrollbarChangeOlder" },
+
     ScrollbarGitAdd = { link = "Added" },
     ScrollbarGitChange = { link = "Changed" },
     ScrollbarGitDelete = { link = "Removed" },
@@ -424,9 +436,11 @@ function M.setup(palette)
     ScrollbarVGitAdd = { link = "ScrollbarGitAdd" },
     ScrollbarVGitChange = { link = "ScrollbarGitChange" },
     ScrollbarVGitDelete = { link = "ScrollbarGitDelete" },
+
     ScrollbarMinimapBase = { fg = palette.fg, bg = palette.charcoal },
     ScrollbarMinimapFloatBorder = { link = "ScrollbarMinimapBase" },
     ScrollbarMinimapViewport = { bg = palette.graphite },
+
     ScrollbarMinimapCursor = { link = "ScrollbarCursor" },
     ScrollbarMinimapSearch = { link = "ScrollbarSearch" },
     ScrollbarMinimapJumpOlder = { link = "ScrollbarJumpOlder" },
@@ -436,6 +450,7 @@ function M.setup(palette)
     ScrollbarMinimapMark = { link = "ScrollbarMark" },
     ScrollbarMinimapChangeOlder = { link = "ScrollbarChangeOlder" },
     ScrollbarMinimapChangeNewer = { link = "ScrollbarChangeNewer" },
+
     ScrollbarMinimapGitAdd = { link = "ScrollbarGitAdd" },
     ScrollbarMinimapGitChange = { link = "ScrollbarGitChange" },
     ScrollbarMinimapGitDelete = { link = "ScrollbarGitDelete" },
