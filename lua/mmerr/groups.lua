@@ -214,6 +214,11 @@ function M.setup(palette)
     shCommandSub = { fg = palette.fg },
     shArithmetic = { fg = palette.fg },
 
+    -- syntax (qf)
+    qfWarning = { link = "DiagnosticWarn" },
+    qfInfo = { link = "DiagnosticInfo" },
+    qfNote = { link = "DiagnosticHint" },
+
     -- syntax (python)
     pythonDecoratorName = { link = "Define" },
 
