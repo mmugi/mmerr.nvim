@@ -439,6 +439,13 @@ function M.setup(palette)
     ScrollbarMinimapVGitAdd = { link = "ScrollbarVGitAdd" },
     ScrollbarMinimapVGitChange = { link = "ScrollbarVGitChange" },
     ScrollbarMinimapVGitDelete = { link = "ScrollbarVGitDelete" },
+
+    -- flash
+    FlashLabel = { fg = palette.black, bg = palette.bubblegum, bold = true },
+    FlashMatch = { fg = palette.white, bg = palette.purple },
+    FlashCurrent = { fg = palette.black, bg = palette.ice },
+    FlashBackdrop = { link = "Comment" },
+    FlashCursor = { link = "Cursor" },
   }
 end
 
