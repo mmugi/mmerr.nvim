@@ -160,6 +160,7 @@ function M.setup(palette)
 
     LspSignatureActiveParameter = { link = "Visual" },
 
+    -- lsp (help lsp-semantic-highlight)
     ["@lsp.typemod.keyword.documentation"] = { link = "SpecialComment" },
 
     -- syntax (help group-name)
@@ -292,7 +293,10 @@ function M.setup(palette)
     ["@tag"] = { link = "Tag" },
     ["@tag.builtin"] = { link = "Special" },
 
+    -- tree-sitter (lua)
     ["@constructor.lua"] = { link = "Delimiter" },
+
+    -- tree-sitter (vimdoc)
     ["@markup.heading.1.delimiter.vimdoc"] = { link = "NonText" },
     ["@markup.heading.2.delimiter.vimdoc"] = { link = "NonText" },
 
