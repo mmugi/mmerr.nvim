@@ -461,6 +461,8 @@ function M.setup(palette)
     TelescopePreviewLine = { link = "TelescopePreviewMatch" },
     TelescopeSelection = { bg = palette.graphite },
     TelescopeSelectionCaret = { fg = palette.capri, bg = palette.graphite },
+    TelescopeMultiSelection = { link = "TelescopePromptPrefix" },
+    TelescopeMultiIcon = { fg = palette.folly },
     TelescopeBorder = { link = "TelescopeNormal" },
     TelescopePromptPrefix = { fg = palette.coral },
     TelescopePromptCounter = { link = "TelescopePromptPrefix" },
